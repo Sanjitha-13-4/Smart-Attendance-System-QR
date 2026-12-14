@@ -12,4 +12,4 @@ A full-stack web application built to automate student attendance tracking using
 - **Backend:** Python, Flask
 - **Database & ORM:** SQLite, SQLAlchemy
 - **Frontend:** HTML5, CSS3, JavaScript
--
+
